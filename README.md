@@ -1,4 +1,4 @@
-<h1>Exercicios de Fixação - Java Alura/h1>
+<h1>Exercicios de Fixação - Java Alura</h1>
 
 <h2>🔖 Sobre</h2>
 <p>Exercicios de fixação do curso de java da alura</p>
